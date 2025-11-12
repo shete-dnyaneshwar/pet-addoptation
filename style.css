@@ -1,0 +1,48 @@
+.card {
+  height: 400px;
+  width: 300px;
+  border: 2px solid black;
+  border-radius: 25px;
+  padding: 10px;
+  margin: 10px;
+  transition-duration: 2s;
+  box-shadow: 5px 5px 2px black;
+}
+
+img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+h2 {
+  color: #d56f3e;
+}
+
+span {
+  color: #9d6f24;
+}
+
+h4 {
+  text-align: right;
+  color: #3c787e;
+}
+
+#pets {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.card:hover{
+  
+  height: 450px;
+  width: 350px;
+  background-color:beige;
+}
+h1{
+  transition-duration: 2s;
+}
+h1:hover{
+
+  color: red;
+  text-align: center;
+}
